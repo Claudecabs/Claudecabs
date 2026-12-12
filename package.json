@@ -1,0 +1,8 @@
+{
+  "name": "claude-cabs-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Claude Cabs online booking and administration platform",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=18"}
+}
